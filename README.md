@@ -7,6 +7,7 @@ Personal collection of reusable [Agent Skills](https://skills.sh/) for backup an
 | Skill | Description | Install |
 | --- | --- | --- |
 | [`lark-skills`](./skills/lark-skills/) | Single lightweight dynamic loader skill for Feishu / Lark (`lark-cli`). | `npx skills add FinleyGe/skills --skill lark-skills` |
+| [`one-page-rfc`](./skills/one-page-rfc/) | Write a brief one-page RFC after a decision is made, for teammate alignment or fast leader review (Markdown default, customizable format). | `npx skills add FinleyGe/skills --skill one-page-rfc` |
 
 ## Installation
 
