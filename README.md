@@ -1,0 +1,49 @@
+# skills
+
+Personal collection of reusable [Agent Skills](https://skills.sh/) for backup and sharing, installable via [`npx skills add`](https://github.com/vercel-labs/skills).
+
+## Available Skills
+
+| Skill | Description | Install |
+| --- | --- | --- |
+| [`lark-skills`](./skills/lark-skills/) | Single lightweight dynamic loader skill for Feishu / Lark (`lark-cli`). | `npx skills add FinleyGe/skills --skill lark-skills` |
+
+## Installation
+
+Install interactively (choose specific skills or all):
+
+```sh
+npx skills add FinleyGe/skills
+```
+
+Install globally (user-level instead of project-level):
+
+```sh
+npx skills add FinleyGe/skills -g
+```
+
+Install specific skill(s) directly:
+
+```sh
+npx skills add FinleyGe/skills --skill lark-skills
+```
+
+List available skills in this repository without installing:
+
+```sh
+npx skills add FinleyGe/skills --list
+```
+
+## Structure
+
+Each skill lives in its own directory under `skills/` with a `SKILL.md` file whose frontmatter `name` matches the directory name:
+
+```text
+skills/
+└── <skill-name>/
+    ├── SKILL.md
+    ├── README.md        # optional
+    └── references/      # optional
+```
+
+> Do not place a `SKILL.md` at the repository root — `npx skills add` stops scanning `skills/` when a root `SKILL.md` is present.
