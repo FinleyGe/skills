@@ -7,6 +7,7 @@ Personal collection of reusable [Agent Skills](https://skills.sh/) for backup an
 | Skill | Description | Install |
 | --- | --- | --- |
 | [`delta`](./skills/delta/) | Universal Delta CLI skill for pulling/syncing thread context & comments, pushing manual summaries, searching/asking past threads, sharing, and worktree/blame/note operations across any agent. | `npx skills add FinleyGe/skills --skill delta` |
+| [`greenfield-architecture`](./skills/greenfield-architecture/) | Manual-only (`/greenfield-architecture`) clean-slate architecture design skill from first principles, with optional gap & migration mapping for existing codebases. | `npx skills add FinleyGe/skills --skill greenfield-architecture` |
 | [`lark-skills`](./skills/lark-skills/) | Single lightweight dynamic loader skill for Feishu / Lark (`lark-cli`). | `npx skills add FinleyGe/skills --skill lark-skills` |
 | [`one-page-rfc`](./skills/one-page-rfc/) | Write a brief one-page RFC after a decision is made, for teammate alignment or fast leader review (Markdown default, customizable format). | `npx skills add FinleyGe/skills --skill one-page-rfc` |
 
